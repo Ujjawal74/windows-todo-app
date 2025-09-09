@@ -1,0 +1,5 @@
+TodoApp Terms and Conditions
+
+1. This software is provided "as-is".
+2. You may not redistribute it without permission.
+3. The publisher is not responsible for any data loss.

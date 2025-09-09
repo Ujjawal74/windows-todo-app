@@ -1,0 +1,12 @@
+PySide6 # for ui development
+pyarmor # for code obfuscation
+# one liner for standalone in terminal 
+# pyarmor gen --output obf todo_app.py (we can run this todo_app.py)
+pyinstaller # for making exe
+# one liner for standalone in terminal 
+# pyinstaller --onefile --windowed --icon=app.ico --name TodoApp --hidden-import=os --hidden-import=sys --hidden-import=sqlite3 --hidden-import=PySide6 --add-data "obf/pyarmor_runtime_000000;pyarmor_runtime_000000" obf\todo_app.py
+# (we can run this exe in dist without installation wizard)
+
+# build.bat is created for saving time for executing pyarmor and pyinstaller (run ./build.bat) -> exe is created in dist folder
+# then this .exe with obsfuscation is used for inno setup.
+# Windows installer (Next → Install → Desktop shortcut → Uninstall from Control Panel) using Inno Setup (create a script .iss and then run from software)
